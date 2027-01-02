@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Duy Vo</title>
-<meta name="description" content="Duy Vo, University of Dayton graduate in Management Information Systems and Finance.">
+<meta name="description" content="Duy Vo, Management Information Systems and Finance student at the University of Dayton.">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,6 +114,11 @@ section{padding:110px 0}
 .tl li{position:relative;padding-left:20px;color:var(--gray);font-size:.95rem;margin-bottom:6px}
 .tl li:before{content:"▸";position:absolute;left:0;color:var(--accent)}
 .tl.next li:before{color:var(--gold)}
+.dots i{font-style:normal;animation:blink 1.4s infinite both}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.15}40%{opacity:1}}
+.loadbar{margin-top:16px;height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;max-width:420px}
+.loadbar span{display:block;height:100%;width:38%;border-radius:999px;background:linear-gradient(90deg,var(--gold),#f5d27a);animation:load 2.4s ease-in-out infinite}
+@keyframes load{0%{transform:translateX(-100%)}100%{transform:translateX(280%)}}
 
 /* ===== PROJECTS ===== */
 .filters{display:inline-flex;gap:4px;background:var(--tile);padding:5px;border-radius:12px;margin-bottom:32px;flex-wrap:wrap}
@@ -273,9 +278,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <blockquote class="quote rv"><p>“Let's go invent tomorrow instead of worrying about what happened yesterday.”</p><cite>Steve Jobs</cite></blockquote>
       </div>
       <div>
-        <p class="body rv">I'm fascinated by how a simple idea can evolve into something transformative, like a flocculant-disinfectant powder that helps provide clean drinking water to disaster-affected communities and military personnel. That's the kind of impact I want my work to have.</p>
-        <p class="body rv">I'm a Management Information Systems graduate of the University of Dayton with a minor in Finance, and I'm exploring my interests in artificial intelligence, project management, and entrepreneurship.</p>
-        <p class="body rv">I bring passion to everything I do. I love working with people, building things that make a real difference, and digging into complex problems until they make sense.</p>
+        <p class="body rv">I'm fascinated by how a simple idea can evolve into something transformative, like a small packet of water-purifying powder that helps provide safe drinking water to disaster-affected communities and military personnel. That's the kind of impact I want my work to have.</p>
+        <p class="body rv">I'm a Management Information Systems student at the University of Dayton with a minor in Finance. My interests lie in artificial intelligence, data analytics, project management, and entrepreneurship, particularly in how technology and business can come together to solve meaningful problems.</p>
+        <p class="body rv">I enjoy working with people, turning ideas into reality, and digging into complex problems until they make sense. Ultimately, I want to build things that matter and make a positive difference in people's lives.</p>
         <div class="facts rv">
           <div class="fact"><span>Degree</span><strong>BBA, MIS + Finance minor</strong></div>
           <div class="fact"><span>Class of</span><strong>2027 · GPA 3.6</strong></div>
@@ -293,32 +298,39 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="timeline">
       <div class="tl next rv">
         <div class="tag">Next chapter</div>
-        <div class="tl-top"><div><h3>Analyst, Technology Control Advisory</h3><div class="co">Deloitte</div></div><span class="when">Starting 2027</span></div>
-        <ul><li>Accepted full-time offer after graduation.</li></ul>
+        <div class="tl-top"><div><h3>Still loading<span class="dots"><i>.</i><i>.</i><i>.</i></span></h3><div class="co">Stay tuned</div></div><span class="when">2027</span></div>
+        <div class="loadbar"><span></span></div>
       </div>
       <div class="tl rv">
         <div class="tl-top"><div><h3>R&amp;D Intern</h3><div class="co">Green Tokai Co., Ltd. · Brookville, OH</div></div><span class="when">May 2026 – Present</span></div>
         <ul>
-          <li>Built an offline AI document search tool in Python that processes 30–50 engineering documents in about 30 minutes.</li>
-          <li>Automated Excel test-plan work by extracting data from engineering documents with LLM-assisted tools.</li>
-          <li>Reviewed ~110 NIST SP 800-171 requirements for defense-industry expansion; presented to management and joined the compliance team.</li>
-          <li>Researched ~200 potential customers and built 5 Airtable dashboards for R&amp;D project tracking.</li>
+          <li>Developed a Python-based AI document search tool to scan 30–50 engineering files and retrieve relevant information.</li>
+          <li>Automated engineering test plan generation using AI and Python, reducing manual work by approximately one hour per test plan.</li>
+          <li>Developed a digital test request and reporting system to streamline test assignments, requirements, and laboratory workflows.</li>
+          <li>Evaluated 110 NIST cybersecurity requirements, ITAR regulations, and Department of Defense requirements to support aerospace market entry.</li>
+          <li>Configured and trained a robotic arm using Hugging Face LeRobot, collecting approximately 50 demonstrations for automation research.</li>
+          <li>Researched product certifications, sustainability standards, and regulatory requirements to support new product development.</li>
+          <li>Identified approximately 200 prospective customers and contributed to product commercialization and website development.</li>
+          <li>Tested AI systems, troubleshot technical issues, and documented findings to improve system reliability.</li>
         </ul>
       </div>
       <div class="tl rv">
         <div class="tl-top"><div><h3>AI Trainer</h3><div class="co">Handshake · Remote</div></div><span class="when">Feb 2026 – May 2026</span></div>
-        <ul><li>Evaluated audio, visual, and text data used to train and improve multimodal AI systems.</li></ul>
-      </div>
-      <div class="tl rv">
-        <div class="tl-top"><div><h3>Election Data Assistant</h3><div class="co">Montgomery County Board of Elections</div></div><span class="when">Nov 2025</span></div>
-        <ul><li>Supported election data operations for the county.</li></ul>
+        <ul>
+          <li>Designed challenging prompts to evaluate AI reasoning, accuracy, and problem-solving capabilities.</li>
+          <li>Evaluated and refined AI-generated responses for factual accuracy, clarity, and instruction adherence.</li>
+          <li>Identified inconsistencies, reasoning errors, and limitations in AI model outputs.</li>
+          <li>Categorized training data and provided detailed feedback to support AI model improvement.</li>
+        </ul>
       </div>
       <div class="tl rv">
         <div class="tl-top"><div><h3>Export &amp; Market Expansion Intern</h3><div class="co">Analysis Express · West Chester, OH</div></div><span class="when">May 2025 – Aug 2025</span></div>
         <ul>
-          <li>Selected through the Ohio Export Internship Program.</li>
-          <li>Researched markets, competitors, regulations, and export classifications for engineering software in Poland, Germany, India, and the UK.</li>
-          <li>Built target-account lists and connected the company with a Poland trade advisor.</li>
+          <li>Conducted international market research across five countries to identify business expansion opportunities.</li>
+          <li>Performed SWOT, competitive landscape, and market risk analyses, recommending Poland and Germany as priority markets.</li>
+          <li>Researched export regulations, trade barriers, tariffs, and export control classifications.</li>
+          <li>Identified approximately 200 prospective customers, distributors, and international business contacts.</li>
+          <li>Collaborated with international trade advisors and stakeholders to develop market entry recommendations.</li>
         </ul>
       </div>
     </div>
@@ -366,7 +378,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <h3>Export Market Expansion</h3>
         <p class="desc">Competitors, pricing, regulations, and target accounts for engineering software abroad.</p>
         <p class="stack">Market research · ECCN · Account targeting</p><p class="more">View details →</p>
-        <div class="visual"><div class="v-pills"><span class="on">Poland</span><span>Germany</span><span>India</span><span>UK</span></div><div class="v-num">4</div><div class="v-lbl">countries researched</div></div>
+        <div class="visual"><div class="v-pills"><span class="on">Poland</span><span>Germany</span><span>India</span><span>UK</span></div><div class="v-num">5</div><div class="v-lbl">countries researched</div></div>
       </div>
 
       <div class="proj rv" data-c="tech" data-id="warehouse" tabindex="0" role="button">
@@ -390,7 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <h3>Excel Test-Plan Automation</h3>
         <p class="desc">Pulls data from engineering documents and fills in test-plan forms automatically.</p>
         <p class="stack">Python · LLM-assisted extraction</p><p class="more">View details →</p>
-        <div class="visual"><div class="v-num">30–45</div><div class="v-lbl">minutes per processing workflow</div></div>
+        <div class="visual"><div class="v-num">~1 hr</div><div class="v-lbl">of manual work saved per test plan</div></div>
       </div>
 
       <div class="proj rv" data-c="tech" data-id="sdlc" tabindex="0" role="button">
@@ -547,10 +559,10 @@ const projects={
     tools:["NIST SP 800-171","CMMC","DFARS","ITAR"]},
   export:{tag:"International Business · Analysis Express",title:"Export Market Expansion",
     sum:"Market research to help an Ohio engineering-software company grow internationally.",
-    stats:[["4","countries"],["1","trade advisor connected"],["Summer","2025"]],
+    stats:[["5","countries"],["~200","prospects identified"],["Summer","2025"]],
     challenge:"The company wanted to sell its dimensional-engineering software in new countries and needed to know where to start.",
-    did:["Researched competitors, pricing, regulations, trade shows, and partnerships in Poland, Germany, India, and the UK.","Researched export classifications (ECCNs), grants, and contacts.","Built target-account lists of companies likely to benefit from the software.","Developed onboarding materials and worked with state trade advisors."],
-    result:"Delivered market reports and account lists, and connected the company with a Poland trade advisor.",
+    did:["Researched markets across five countries, including Poland, Germany, India, and the UK.","Performed SWOT, competitive landscape, and market risk analyses.","Researched export classifications (ECCNs), grants, and contacts.","Built target-account lists of companies likely to benefit from the software.","Developed onboarding materials and worked with state trade advisors."],
+    result:"Recommended Poland and Germany as priority markets, identified about 200 prospective customers and contacts, and connected the company with a Poland trade advisor.",
     tools:["Market research","Competitor analysis","ECCN","Account targeting"]},
   warehouse:{tag:"Data Warehouse · MIS 467",title:"NYC Tourism Data Warehouse",
     sum:"An individual project designing a data warehouse for a hypothetical New York City tourism board.",
@@ -568,10 +580,10 @@ const projects={
     tools:["Power BI","Data visualization"]},
   testplan:{tag:"AI · Automation · Green Tokai R&D",title:"Excel Test-Plan Automation",
     sum:"An app that pulls information from engineering documents and fills in Excel test plans.",
-    stats:[["30–45 min","per workflow"],["5","Airtable dashboards built"]],
+    stats:[["~1 hr","saved per test plan"],["5","Airtable dashboards built"]],
     challenge:"Filling in test-plan forms by hand from engineering documents was slow and repetitive.",
     did:["Built a Python, LLM-assisted tool that extracts data from engineering documents.","Set it up to populate Excel forms and test plans automatically.","Validated the output and debugged accuracy issues.","Separately built 5 Airtable interfaces with dashboards, schedules, and Gantt-style planning for R&D projects."],
-    result:"Implemented and tested, with accuracy improvements continuing.",
+    result:"Reduced manual work by about one hour per test plan.",
     tools:["Python","LLMs","Excel","Airtable"]},
   sdlc:{tag:"Systems Analysis · MIS 380",title:"SDLC Consulting Project",
     sum:"A simulated consulting engagement to plan a company's new database and information system.",
